@@ -1,0 +1,4 @@
+flask
+mongoengine
+scikit-learn
+numpy
